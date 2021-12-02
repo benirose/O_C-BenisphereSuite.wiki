@@ -18,6 +18,12 @@ I also brought over the functionality from the [Logarhythm Branch](https://githu
 
 _Disclaimer_: Neither of these new features save to internal memory yet, and probably never will.
 
+### Removed Apps
+
+To make room for these and future changes, I have removed the following apps:
+
+* Captain MIDI
+
 ## Future plans
 
 My next goal is to port the Mutable Instruments Grids to an app. This will allow you to select one of the 3 channels on the 1st output, and another channel or an accent channel on the second. It will be difficult to fit the grid data in, and will require removing several apps to do so.
