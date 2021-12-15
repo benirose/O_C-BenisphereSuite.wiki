@@ -28,4 +28,4 @@ To make room for these and future changes, I have removed the following apps:
 
 My next goal is to port the Mutable Instruments Grids to an app. This will allow you to select one of the 3 channels on the 1st output, and another channel or an accent channel on the second. It will be difficult to fit the grid data in, and will require removing several apps to do so.
 
-Also keep an eye out for built releases so you don't have to compile the code yourself! 
+Releases are available to download [here](https://github.com/benirose/O_C-HemisphereSuite/releases).
