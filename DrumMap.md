@@ -4,7 +4,7 @@ If you are unfamiliar with the premise of Grids, watch this video for an excelle
 
 _Thanks to Émilie Gillet for making the code for Mutable Instruments modules open source!_
 
-Controls
+## Controls
 
 * Digital Ins: A clock at Digital 1 advances the sequencer, and a clock at Digital 2 resets to the first step
 * CV Ins: Assignable, see below
