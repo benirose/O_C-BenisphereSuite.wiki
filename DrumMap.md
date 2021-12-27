@@ -10,6 +10,7 @@ _Thanks to Émilie Gillet for making the code for Mutable Instruments modules op
 * CV Ins: Assignable, see below
 * Outputs: Trigger outputs for each channel
 * Encoder Push: Cycles the cursor between parameters
+* Encoder Turn: Changes channel type, increases/decreases selected parameter, or changes CV In assignment
 
 In order to make parameter changes more performable using the encoder, knob acceleration has been implemented for the "Fill", "X", "Y" and "Chaos" parameters. This means if you turn the knob quickly it will traverse the whole range, but if you turn it slowly it will increment by a single value. 
 
