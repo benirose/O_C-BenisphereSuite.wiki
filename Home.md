@@ -38,4 +38,4 @@ To make room for these and future changes, I have removed the following full-wid
 * Neural Network
 * Pong
 
-Releases are available to download [here](/releases).
+Releases are available to download [here](https://github.com/benirose/O_C-BenisphereSuite/releases).
