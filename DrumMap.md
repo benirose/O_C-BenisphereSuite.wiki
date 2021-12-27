@@ -16,6 +16,8 @@ In order to make parameter changes more performable using the encoder, knob acce
 
 Additionally, DrumMap will auto-reset after ~2 seconds of no clock signal. 
 
+_Note: Due to memory limitations, only the "fill", "x", "y", and "chaos" parameters will be saved with the applet data._
+
 ## Assignable CV Inputs
 
 You can change the CV Input assignment from “Part A Fill and Part B Fill”, “X and Y coordinates” and “Part A Fill and Chaos” (the last is useful when you’re using accent on channel 2, since it has no fill). CV is *added* to the parameter value set via the encoder, and voltages from -3 to +5 are supported. This means when the parameter is set in the middle, you should be able to use a +/-5 volt CV signal to reach both ends of the parameter. 
