@@ -7,3 +7,5 @@ Shredder is a 2-channel, 16-step CV sequencer on a 4x4 grid, inspired by the [No
 * Outputs: A/C is Channel 1's output, and B/D is Channel 2's output
 * Encoder Push: Double-push shreds value when on channel ranges. Single-push cycles the cursor between parameters
 * Encoder Turn: Changes the range, changes which channels go through the quantizer, or changes the quantizer scale
+
+_Note: Due to memory limitations, generated sequences cannot be saved. However, all parameters will be saved and new sequences will be generated from those settings on power up._
