@@ -38,4 +38,8 @@ To make room for these and future changes, I have removed the following full-wid
 * Neural Network
 * Pong
 
-Releases are available to download [here](https://github.com/benirose/O_C-BenisphereSuite/releases).
+### Installation
+
+Head over to the [releases](https://github.com/benirose/O_C-BenisphereSuite/releases) section and download the latest release. Follow the ["Method A" instructions](https://ornament-and-cri.me/firmware/#method_a) from the Ornament and Crime website, except use the hex file you downloaded from the releases section.
+
+Alternatively, you can follow instructions in [this video](https://www.youtube.com/watch?v=dg_acylaMZU).
