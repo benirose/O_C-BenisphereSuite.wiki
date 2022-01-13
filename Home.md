@@ -8,7 +8,7 @@ For documentation of previous existing applets, see the main Hemispheres repo wi
 
 ### [[DrumMap]]
 
-A 2-channel port of Mutable Instruments "Grids". 
+A 2-channel port of the Mutable Instruments "Grids". 
 
 ### [[Shredder]]
 
