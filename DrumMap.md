@@ -6,11 +6,13 @@ _Thanks to Émilie Gillet for making the code for Mutable Instruments modules op
 
 ## Controls
 
-* Digital Ins: A 32nd note clock (8ppqn) at Digital 1 advances the sequencer, and a clock at Digital 2 resets to the first step
+* Digital Ins: A clock at Digital 1 advances the sequencer, and a clock at Digital 2 resets to the first step
 * CV Ins: Assignable, see below
 * Outputs: Trigger outputs for each channel
 * Encoder Push: Cycles the cursor between parameters
 * Encoder Turn: Changes channel type, increases/decreases selected parameter, or changes CV In assignment
+
+DrumMap expects a 32nd note clock (8ppqn) to operate normally, but can use other clock speeds to advance the sequencer at slower or faster rates.
 
 In order to make parameter changes more performable using the encoder, knob acceleration has been implemented for the "Fill", "X", "Y" and "Chaos" parameters. This means if you turn the knob quickly it will traverse the whole range, but if you turn it slowly it will increment by a single value. 
 
