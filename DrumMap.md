@@ -6,7 +6,7 @@ _Thanks to Émilie Gillet for making the code for Mutable Instruments modules op
 
 ## Controls
 
-* Digital Ins: A clock at Digital 1 advances the sequencer, and a clock at Digital 2 resets to the first step
+* Digital Ins: A 32nd note clock (8ppqn) at Digital 1 advances the sequencer, and a clock at Digital 2 resets to the first step
 * CV Ins: Assignable, see below
 * Outputs: Trigger outputs for each channel
 * Encoder Push: Cycles the cursor between parameters
