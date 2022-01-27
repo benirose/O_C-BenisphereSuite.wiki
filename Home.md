@@ -14,6 +14,16 @@ A 2-channel port of the Mutable Instruments "Grids".
 
 A 2-channel looping random CV sequencer, inspired by the Noise Engineering "Mimetic Digitalis"
 
+## Imported from Logarhythm Branch
+
+## [TB 3PO](https://github.com/Logarhythm1/O_C-HemisphereSuite/wiki/TB-3PO)
+
+A TB-303 style sequencer
+
+## [Stairs](https://github.com/Logarhythm1/O_C-HemisphereSuite/wiki/Stairs)
+
+A clocked voltage generator based on the Noise Engineering "Clep Diaz"
+
 ## Improvements to existing apps
 
 ### Carpeggio
