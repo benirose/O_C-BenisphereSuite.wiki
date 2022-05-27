@@ -10,3 +10,4 @@ Bug Crack is a hi-fi replacement for BootsNCats. It has a nice and boom kick, as
 
 ## Parameters
 
+In progress...
