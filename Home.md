@@ -14,6 +14,10 @@ A 2-channel port of the Mutable Instruments "Grids".
 
 A 2-channel looping random CV sequencer, inspired by the Noise Engineering "Mimetic Digitalis"
 
+### [[Bug Crack]]
+
+A hi-fi replacement for BootsNCats
+
 ## Imported from Logarhythm Branch
 
 ## [TB 3PO](https://github.com/Logarhythm1/O_C-HemisphereSuite/wiki/TB-3PO)
@@ -36,7 +40,9 @@ Added the ability to change the mode of the second output. Existing 8-bit unquan
 
 I also brought over the functionality from the [Logarhythm Branch](https://github.com/Logarhythm1/O_C-HemisphereSuite/wiki) to set the range of the quantized output from 1-32 notes.
 
-_Disclaimer_: Neither of these new features save to internal memory yet, and probably never will due to size constraints.
+### Burst
+
+Added "acceleration" and "jitter" parameters. Acceleration allows you to have the bursts speed up (+) or slow down (-) and jitter adds randomness between each burst.
 
 ### Removed Apps
 
@@ -44,7 +50,6 @@ To make room for these and future changes, I have removed the following full-wid
 
 * Captain MIDI
 * Darkest Timeline
-* Enigma
 * Neural Network
 * Pong
 
