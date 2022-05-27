@@ -16,7 +16,7 @@ A 2-channel looping random CV sequencer, inspired by the Noise Engineering "Mime
 
 ### [[Bug Crack]]
 
-A hi-fi replacement for BootsNCats
+A hi-fi replacement for BootsNCats (New in 1.2)
 
 ## Imported from Logarhythm Branch
 
