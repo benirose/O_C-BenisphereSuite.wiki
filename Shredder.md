@@ -1,5 +1,7 @@
 Shredder is a 2-channel, 16-step CV sequencer on a 4x4 grid, inspired by the [Noise Engineering Mimetic Digitalis](https://noiseengineering.us/products/mimetic-digitalis). Each channel can have random values "shred" to the sequence within a specified range. Ranges can be from 1 to 5 volts unipolar, or 1 to 3 volts bi-polar. Additionally, one or both channels can run through the quantizer.
 
+See it in action: https://youtu.be/yLr3vQJm3wM
+
 ## Controls
 
 * Digital Ins: A clock to Digital 1 plays the CV at the current position for both channels and advances to the next step (x, then y), and Digital 2 resets to (1,1)
