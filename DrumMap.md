@@ -18,7 +18,7 @@ In order to make parameter changes more performable using the encoder, knob acce
 
 Additionally, DrumMap will auto-reset after ~2 seconds of no clock signal. 
 
-_Note: Due to memory limitations, only the "fill", "x", "y", and "chaos" parameters will be saved with the applet data._
+_Update in v1.2 - All parameters now save!_
 
 ## Assignable CV Inputs
 
