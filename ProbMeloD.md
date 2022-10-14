@@ -14,4 +14,4 @@ Probabilities are defined as weights from 0-10 for choosing a specific note. For
 
 ## Pairing with ProbDiv and Looping
 
-ProbMeloD does not have any looping functionality on its own, but can loop when paired with [[ProbDiv]]. If ProbDiv and ProbMeloD are loaded in each hemisphere, they will automatically link. Clock division outputs from ProbDiv will automatically trigger ProbMeloD, and ProbMeloD will capture a loop when ProbDiv is looping as well. When used together they can be treated as a whole probabilistic sequencer!
+ProbMeloD does not have any looping functionality on its own, but can loop when paired with [[ProbDiv]]. Like ProbDiv, a new loop is generated when any parameters in ProbMeloD are changed. If ProbDiv and ProbMeloD are loaded in each hemisphere, they will automatically link. Clock division outputs from ProbDiv will automatically trigger ProbMeloD, and ProbMeloD will capture a loop when ProbDiv is looping as well. When used together they can be treated as a whole probabilistic sequencer!
