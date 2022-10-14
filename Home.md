@@ -57,4 +57,6 @@ To make room for these and future changes, I have removed the following full-wid
 
 Head over to the [releases](https://github.com/benirose/O_C-BenisphereSuite/releases) section and download the latest release. Follow the ["Method A" instructions](https://ornament-and-cri.me/firmware/#method_a) from the Ornament and Crime website, except use the hex file you downloaded from the releases section.
 
+NOTE: If you run into an issue where the Teensy Loader is telling you the hex file is "Too Large", you can download [this file](https://github.com/benirose/O_C-BenisphereSuite/raw/production/software/FixTooLargeError.hex) and it upload it to your Teensy. After, try uploading the Benisphere Suite hex file again and it should work. If not, please open an issue!
+
 Alternatively, you can follow instructions in [this video](https://www.youtube.com/watch?v=dg_acylaMZU).
