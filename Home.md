@@ -18,13 +18,21 @@ A 2-channel looping random CV sequencer, inspired by the Noise Engineering "Mime
 
 A hi-fi replacement for BootsNCats (New in 1.2)
 
+### [[ProbDiv]]
+
+A stochastic rhythm generator (New in 1.3)
+
+### [[ProbMeloD]]
+
+A stochastic melody generator (New in 1.3)
+
 ## Imported from Logarhythm Branch
 
-## [TB 3PO](https://github.com/Logarhythm1/O_C-HemisphereSuite/wiki/TB-3PO)
+### [TB 3PO](https://github.com/Logarhythm1/O_C-HemisphereSuite/wiki/TB-3PO)
 
 A TB-303 style sequencer
 
-## [Stairs](https://github.com/Logarhythm1/O_C-HemisphereSuite/wiki/Stairs)
+### [Stairs](https://github.com/Logarhythm1/O_C-HemisphereSuite/wiki/Stairs)
 
 A clocked voltage generator based on the Noise Engineering "Clep Diaz"
 
@@ -43,6 +51,14 @@ I also brought over the functionality from the [Logarhythm Branch](https://githu
 ### Burst
 
 Added "acceleration" and "jitter" parameters. Acceleration allows you to have the bursts speed up (+) or slow down (-) and jitter adds randomness between each burst.
+
+### AttenOff
+
+Updated attenuation to allow for inversion, now going from -100% to 100%. Added new feature to toggle summing of the A & B signals at the B output, turning this into a cascading attenuverter.
+
+### Resets on Sequencers
+
+Sequence5, TrigSeq, TrigSeq16, Carpeggio, and Shredder have all had their Reset code updated to work as expected: step 1 is never skipped after a reset, regardless if a clock signal is sent at the same time or if the clock is not running when the sequencer is reset.
 
 ### Removed Apps
 
