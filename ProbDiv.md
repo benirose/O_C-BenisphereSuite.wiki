@@ -1,18 +1,18 @@
-ProbDiv is a stochastic rhythm generater where you can assign probability to different clock divisions. It takes inspiration from the rhythm section of the [Stochastic Inspiration Generator](https://www.modulargrid.net/e/stochastic-instruments-stochastic-inspiration-generator), except it uses clock dividers instead of note divisions. You can also capture a loop based on the probability settings with anywhere between 1 and 32 steps. It can be used by itself or with [[ProbMeloD]], which it will automatically link to.
+ProbDiv is a stochastic rhythm generator where you can assign probability to different clock division settings. It takes inspiration from the rhythm section of the [Stochastic Inspiration Generator](https://www.modulargrid.net/e/stochastic-instruments-stochastic-inspiration-generator), except it uses clock divisions instead of note divisions. You can also capture a loop based on the probability settings with anywhere between 1 and 32 steps. It can be used by itself or with [[ProbMeloD]], which it will automatically link to.
 
-There are four clock dividers that can be given probability, `/1`, `/2`, `/4`, and `/8`. Each time a clock divider triggers, a new one is selected based on the probability settings for each divider. If all dividers have a probability of 0, nothing will be selected and no clocks will be output.
+At the heart of ProbDiv is a clock divider. There are four clock divisions that can be given probability of being selected, `/1`, `/2`, `/4`, and `/8`. On the first clock input received at Digital 1, a new division is selected based on the probability settings for each division. Once that division is reached, a trigger is sent to Output A/C, another division is selected, and the process starts over. If all divisions have a probability of 0, nothing will be selected and no clocks will be output.
 
 ## Controls
 
-* Digital Ins: Digital 1 clocks the current selected divider, and Digital 2 resets the divider or loop
+* Digital Ins: Digital 1 clocks the divider, and Digital 2 resets the divider or loop
 * CV Ins: CV1 sets the loop length, CV2 reseeds the loop using the current probability values (when signal > 2.5v)
-* Outputs: A/C is the divided clock, B/D is clock pulses that are skipped when a divider > `/1` is active
+* Outputs: A/C is the divided clock, B/D is clock pulses that are skipped when a division > `/1` is active
 * Encoder Push: Cycles the cursor between clock divisions and the loop length
 * Encoder Turn: Changes probability for division, enable/disable loop and change loop length
 
 ## Probabilities
 
-Probabilities are defined as weights from 0-10 for choosing a specific division. For example, if you only have a probability set for `/1` it will always be selected no matter the probability. Or if you have a probability 10 for both `/1` and `/2`, it will be a 50/50 chance of either division being selected. Probability value can be thought of as the number of raffle tickets entered for each divider when it’s time to pick a new one, which is any time the currently selected divider finishes its division. 
+Probabilities are defined as weights from 0-10 for choosing a specific division. For example, if you only have a probability set for `/1` it will always be selected no matter the if the probability is 1 or 10. Or if you have a probability of 10 for both `/1` and `/2`, it will be a 50/50 chance of either division being selected. Probability value can be thought of as the number of raffle tickets entered for each division setting when it’s time to pick a new one, which is any time the currently selected division is reached.
 
 ## Looping
 
