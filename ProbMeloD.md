@@ -1,5 +1,7 @@
 ProbMeloD is a stochastic melody generator inspired by the [Melodicer](https://www.modulargrid.net/e/vermona-melodicer) and [Stochastic Inspiration Generator](https://www.modulargrid.net/e/stochastic-instruments-stochastic-inspiration-generator). It allows you to assign probability to each note in a chromatic scale, as well as set the range of octaves to pick notes from. It can be used by itself or with [[ProbDiv]], which it will automatically link to.
 
+See it in action: https://www.youtube.com/watch?v=uR8pLUVNDjI
+
 ## Controls
 
 * Digital Ins: Digital 1 selects a note based on the current probability and range values
