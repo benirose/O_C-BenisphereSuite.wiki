@@ -14,7 +14,7 @@ See it in action: https://www.youtube.com/watch?v=uR8pLUVNDjI
 
 ## Probabilities
 
-Probabilities are defined as weights from 0-10 for choosing a specific division. For example, if you only have a probability set for `/1` it will always be selected no matter the if the probability is 1 or 10. Or if you have a probability of 10 for both `/1` and `/2`, it will be a 50/50 chance of either division being selected. Probability value can be thought of as the number of raffle tickets entered for each division setting when it’s time to pick a new one, which is any time the currently selected division is reached.
+Probabilities are defined as weights from 0-10 for choosing a specific division. For example, if you only have a probability set for `/1` it will always be selected no matter the if the probability is 1 or 10. Or if you have a probability of 10 for both `/1` and `/2`, it will be a 50/50 chance of either division being selected. Probability value can be thought of as the number of raffle tickets entered for each division setting when it’s time to pick a new one, which is any time the current division is reached.
 
 ## Looping
 
